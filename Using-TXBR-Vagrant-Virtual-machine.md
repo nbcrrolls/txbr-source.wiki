@@ -20,3 +20,12 @@ cd txbr-source/vagrant
 ```Bash
 vagrant ssh -- -X
 ``` 
+
+### Step 3 Build & Install copy of txbr copied by **start_vm.sh**
+
+```Bash
+# assuming connected to vm from step 3
+cd /vagrant/txbr
+python setup.py build
+python setup.py install
+```
