@@ -27,5 +27,5 @@ vagrant ssh -- -X
 # assuming connected to vm from step 3
 cd /vagrant/txbr
 python setup.py build
-python setup.py install
+sudo python setup.py install
 ```
