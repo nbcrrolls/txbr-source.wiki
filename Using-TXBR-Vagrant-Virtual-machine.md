@@ -29,3 +29,5 @@ cd /vagrant/txbr
 python setup.py build
 sudo python setup.py install
 ```
+
+**NOTE:** Instead of running **Step 3** one could also invoke **git clone** to download txbr-source into virtual machine and build that. If this is done, be sure to update **setup.cfg** in the txbr-source directory.
