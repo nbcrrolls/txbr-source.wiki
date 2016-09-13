@@ -16,9 +16,11 @@ vagrant up
 ```
 **NOTE:** **vagrant up** can take 5 to 10 minutes to create and configure the virtual machine
 
-### Step 3 Download copy of **TXBR** zip file
+### Step 3 Getting **TXBR** onto Vagrant VM
 
-**NOTE:** One could also us cp -r and copy the entire txbr-source directory and put it in **vagrant** subdirectory. 
+There are three options here. Option **1** is to download txbr from github on the host computer and copy over to Vagrant. Option **2** is to copy the txbr source tree into **vagrant** folder so the VM can see it. Option **3** is to directly clone txbr from github on the vm.
+
+#### Option 1
 
 First download a copy of the txbr source tree as a zip file from:
 
