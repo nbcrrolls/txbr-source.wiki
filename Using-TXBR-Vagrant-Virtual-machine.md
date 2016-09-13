@@ -22,7 +22,7 @@ In this step download a copy of the txbr source tree as a zip file from:
 
 https://github.com/nbcrrolls/txbr-source
 
-**SCREENSHOT**
+![Download txbr source from github](images/download_source.png)
 
 Then copy or move it to **vagrant/** directory under current source tree.  Below is a command to do this if currently residing in **txbr-source** directory and on a Linux box:
 
