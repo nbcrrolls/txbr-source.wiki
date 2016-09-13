@@ -18,6 +18,7 @@ vagrant up
 
 ### Step 3 Download copy of **TXBR** zip file
 
+**NOTE:** One could also us cp -r and copy the entire txbr-source directory and put it in **vagrant** subdirectory. 
 
 First download a copy of the txbr source tree as a zip file from:
 
