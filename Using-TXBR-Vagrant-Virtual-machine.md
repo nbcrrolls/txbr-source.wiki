@@ -39,11 +39,19 @@ vagrant ssh -- -X
 ### Step 5 Build & Install txbr
 ```Bash
 # assuming connected to vm from step 3
-cd /home/vagrant
-cp /vagrant/txbr-source-master.zip
+cp /vagrant/txbr-source-master.zip .
 unzip txbr-source-master
 cd txbr-source-master
 python setup.py build
 sudo python setup.py install
+```
+
+### Step 6 Reconstruct flockhouse virus in example directory
+
+```Bash
+cd examples/data
+tar -zxf fhv6.tar.gz
+cd fhv6
+runtxbr.py -b fhv6a,fhv6b
 ```
 
