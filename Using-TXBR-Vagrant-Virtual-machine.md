@@ -18,13 +18,17 @@ vagrant up
 
 ### Step 3 Download copy of **TXBR** zip file
 
-In this step download a copy of the txbr source tree as a zip file from:
+
+First download a copy of the txbr source tree as a zip file from:
 
 https://github.com/nbcrrolls/txbr-source
 
+By clicking on the **Clone or download** button circled in red below. Then click on **Download ZIP** button at bottom of popup that appears, circled in green below.
+
 ![Download txbr source from github](images/download_source.png)
 
-Then copy or move it to **vagrant/** directory under current source tree.  Below is a command to do this if currently residing in **txbr-source** directory and on a Linux box:
+Now copy or move the downloaded **zip** file to **vagrant/** directory under current source tree.  
+Below is a command to do this if the terminal is currently residing in **txbr-source** directory and on a Linux box:
 
 ```Bash
 mv Downloads/txbr-source-master.zip vagrant/.
