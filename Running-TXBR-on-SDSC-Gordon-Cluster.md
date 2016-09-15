@@ -11,23 +11,23 @@ make singularity
 # Step 2 Copy singularity image to Gordon
 
 ```Bash
-scp dist/<TXBR img file> gordon.sdsc.edu:/oasis/scratch/<REPLACE WITH GORDON USERNAME>/temp_project
+scp dist/<TXBR img file> gordon.sdsc.edu:/oasis/projects/nsf/<ACCOUNT>/<GORDON USERNAME>
 
 # also copy up fhv6
-scp examples/data/fhv6.tar.gz /oasis/scratch/<REPLACE WITH GORDON USERNAME>/temp_project
+scp examples/data/fhv6.tar.gz /oasis/projects/nsf/<ACCOUNT>/<GORDON USERNAME>
 ```
 
 # Step 3 Start interactive job on gordon
 
 ```Bash
 ssh gordon.sdsc.edu
-qsub -I -q normal -l nodes=1:ppn=16:native,walltime=2:00:00 -A <ENTER PROJECT>
+qsub -I -q normal -l nodes=1:ppn=16:native,walltime=2:00:00 -A <ACCOUNT>
 ```
 
 # Step 4 Run txbr on fhv6 NOT WORKING
 
 ```Bash
-cd /oasis/scratch/<REPLACE WITH GORDON USERNAME>/temp_project
+cd /oasis/projects/nsf/<ACCOUNT>/<GORDON USERNAME>
 tar -zxf fhv6
 cd fhv6
 /opt/singularity/bin/singularity run ../<TXBR img file>
@@ -64,7 +64,6 @@ Traceback (most recent call last):
   File "/usr/lib64/python2.7/site-packages/gtk-2.0/gtk/__init__.py", line 52, in _init
     _gtk.init_check()
 RuntimeError: could not open display
-[churas@gcn-20-68 temp_project]$ /opt/singularity/bin/singularity run txbr-v3.1.
 ```
 
 When done type **exit** to get off of compute node
