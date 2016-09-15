@@ -34,4 +34,37 @@ cd fhv6
 
 ```
 
+## ERROR on Gordon, need to fix:
+
+```Bash
+/opt/singularity/bin/singularity run txbr-v3.1.2-dev.img 
+WARNING: Non existant 'bind point' in container: '/projects'
+WARNING: Non existant 'bind point' in container: '/oasis'
+Traceback (most recent call last):
+  File "/usr/bin/runtxbr.py", line 7, in <module>
+    import util
+  File "/usr/lib64/python2.7/site-packages/util/__init__.py", line 12, in <module>
+    from improcess import *
+  File "/usr/lib64/python2.7/site-packages/util/improcess.py", line 3, in <module>
+    import pylab
+  File "/usr/lib64/python2.7/site-packages/pylab.py", line 1, in <module>
+    from matplotlib.pylab import *
+  File "/usr/lib64/python2.7/site-packages/matplotlib/pylab.py", line 265, in <module>
+    from matplotlib.pyplot import *
+  File "/usr/lib64/python2.7/site-packages/matplotlib/pyplot.py", line 97, in <module>
+    _backend_mod, new_figure_manager, draw_if_interactive, _show = pylab_setup()
+  File "/usr/lib64/python2.7/site-packages/matplotlib/backends/__init__.py", line 25, in pylab_setup
+    globals(),locals(),[backend_name])
+  File "/usr/lib64/python2.7/site-packages/matplotlib/backends/backend_gtkagg.py", line 10, in <module>
+    from matplotlib.backends.backend_gtk import gtk, FigureManagerGTK, FigureCanvasGTK,\
+  File "/usr/lib64/python2.7/site-packages/matplotlib/backends/backend_gtk.py", line 13, in <module>
+    import gtk; gdk = gtk.gdk
+  File "/usr/lib64/python2.7/site-packages/gtk-2.0/gtk/__init__.py", line 64, in <module>
+    _init()
+  File "/usr/lib64/python2.7/site-packages/gtk-2.0/gtk/__init__.py", line 52, in _init
+    _gtk.init_check()
+RuntimeError: could not open display
+[churas@gcn-20-68 temp_project]$ /opt/singularity/bin/singularity run txbr-v3.1.
+```
+
 When done type **exit** to get off of compute node
