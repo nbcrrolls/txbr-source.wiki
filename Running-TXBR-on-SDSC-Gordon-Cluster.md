@@ -12,8 +12,10 @@ make singularity
 
 # Step 2 Copy singularity image to Gordon
 
-* Requires
- * Linux with [Singularity][singularity] installed
+* **Requires**
+ * Linux with the following installed:
+  * Make
+  * [Singularity][singularity]
 
 ```Bash
 scp dist/<TXBR img file> gordon.sdsc.edu:/oasis/projects/nsf/<ACCOUNT>/<GORDON USERNAME>
