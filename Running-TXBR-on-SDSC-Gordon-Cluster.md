@@ -24,46 +24,38 @@ ssh gordon.sdsc.edu
 qsub -I -q normal -l nodes=1:ppn=16:native,walltime=2:00:00 -A <ACCOUNT>
 ```
 
-# Step 4 Run txbr on fhv6 NOT WORKING
+# Step 4 Run txbr on fhv6
 
 ```Bash
+# load singularity
+module load singularity/2.1.2
 cd /oasis/projects/nsf/<ACCOUNT>/<GORDON USERNAME>
 tar -zxf fhv6
 cd fhv6
-/opt/singularity/bin/singularity run ../<TXBR img file>
-
+../<TXBR img file> -b fhv6a,fhv6b
 ```
 
-## ERROR on Gordon, need to fix:
+Above will generate output like this:
 
 ```Bash
-/opt/singularity/bin/singularity run txbr-v3.1.2-dev.img 
-WARNING: Non existant 'bind point' in container: '/projects'
-WARNING: Non existant 'bind point' in container: '/oasis'
-Traceback (most recent call last):
-  File "/usr/bin/runtxbr.py", line 7, in <module>
-    import util
-  File "/usr/lib64/python2.7/site-packages/util/__init__.py", line 12, in <module>
-    from improcess import *
-  File "/usr/lib64/python2.7/site-packages/util/improcess.py", line 3, in <module>
-    import pylab
-  File "/usr/lib64/python2.7/site-packages/pylab.py", line 1, in <module>
-    from matplotlib.pylab import *
-  File "/usr/lib64/python2.7/site-packages/matplotlib/pylab.py", line 265, in <module>
-    from matplotlib.pyplot import *
-  File "/usr/lib64/python2.7/site-packages/matplotlib/pyplot.py", line 97, in <module>
-    _backend_mod, new_figure_manager, draw_if_interactive, _show = pylab_setup()
-  File "/usr/lib64/python2.7/site-packages/matplotlib/backends/__init__.py", line 25, in pylab_setup
-    globals(),locals(),[backend_name])
-  File "/usr/lib64/python2.7/site-packages/matplotlib/backends/backend_gtkagg.py", line 10, in <module>
-    from matplotlib.backends.backend_gtk import gtk, FigureManagerGTK, FigureCanvasGTK,\
-  File "/usr/lib64/python2.7/site-packages/matplotlib/backends/backend_gtk.py", line 13, in <module>
-    import gtk; gdk = gtk.gdk
-  File "/usr/lib64/python2.7/site-packages/gtk-2.0/gtk/__init__.py", line 64, in <module>
-    _init()
-  File "/usr/lib64/python2.7/site-packages/gtk-2.0/gtk/__init__.py", line 52, in _init
-    _gtk.init_check()
-RuntimeError: could not open display
+INFO: txbr_align.py -b fhv6a,fhv6b -d /projects/ps-camera/txbr/fhv6 --wd /projects/ps-camera/txbr/fhv6 --bin 1
+INFO: Load project: (b='fhv6a,fhv6b',d='/projects/ps-camera/txbr/fhv6',bin='1')
+INFO: Initialize TxBR project: (/projects/ps-camera/txbr/fhv6,fhv6) ['a', 'b']
+INFO: Project bin factor set to: 1
+INFO: Load series: (b='fhv6a',d='/projects/ps-camera/txbr/fhv6',bin='1')
+INFO: Set the bin factor of txbr.utilities.datastack.MRCStack: /projects/ps-camera/txbr/fhv6/fhv6a.preali, bin=1 to 1
+.
+.
+.
+[/projects/ps-camera/txbr/fhv6/txbr-backprojection/bin1/fhv6_z_-50.0.out] /projects/ps-camera/txbr/fhv6/txbr-backprojection/bin1/fhv6_z_-50.00.out 101
+INFO: imod /projects/ps-camera/txbr/fhv6/txbr-backprojection/bin1/fhv6_z_-50.0.out /projects/ps-camera/txbr/fhv6/txbr-align/bin1/fhv6.mod
+INFO: Total Time for the backprojection: 31.052032
+ERROR  : Could not clear loop device /dev/loop0: (16) Device or resource busy
+[churas@gcn-20-68 fhv6]$ 3dmod: cannot connect to X server 
 ```
+
+The results will be located in this file:
+
+**txbr-backprojection/bin1/fhv6_z_-50.0.out**
 
 When done type **exit** to get off of compute node
