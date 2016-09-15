@@ -5,6 +5,7 @@ This page contains instructions on running TXBR on SDSC Gordon cluster using the
 
 ```Bash
 git clone https://github.com/nbcrrolls/txbr-source
+cd txbr-source
 make singularity
 ```
 
