@@ -1,3 +1,4 @@
+[singularity]: http://singularity.lbl.gov/
 This page contains instructions on running TXBR on SDSC Gordon cluster using the txbr singularity image.
 
 
@@ -10,6 +11,9 @@ make singularity
 ```
 
 # Step 2 Copy singularity image to Gordon
+
+* Requires
+ * Linux with [Singularity][singularity] installed
 
 ```Bash
 scp dist/<TXBR img file> gordon.sdsc.edu:/oasis/projects/nsf/<ACCOUNT>/<GORDON USERNAME>
