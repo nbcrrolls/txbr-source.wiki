@@ -8,6 +8,7 @@ This page describes how to startup and use the Vagrant virtual machine definitio
 * [Vagrant][vagrant]
 * [Virtualbox][virtualbox]
 * git
+
 ### Step 1
 
 Clone the txbr-source tree
