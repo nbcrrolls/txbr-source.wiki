@@ -3,7 +3,7 @@
 This page contains instructions on running **TxBR** on [SDSC Gordon cluster][gordon] using the **TxBR** singularity image.
 
 
-# Step 1 Building singularity image
+## Step 1 Building singularity image
 
 ```Bash
 git clone https://github.com/nbcrrolls/txbr-source
@@ -11,7 +11,7 @@ cd txbr-source
 make singularity
 ```
 
-# Step 2 Copy singularity image to [Gordon][gordon]
+## Step 2 Copy singularity image to [Gordon][gordon]
 
 * **Requires**
  * Linux with the following installed:
@@ -25,14 +25,14 @@ scp dist/<TXBR img file> gordon.sdsc.edu:/oasis/projects/nsf/<ACCOUNT>/<GORDON U
 scp examples/data/fhv6.tar.gz /oasis/projects/nsf/<ACCOUNT>/<GORDON USERNAME>
 ```
 
-# Step 3 Start interactive job on gordon
+## Step 3 Start interactive job on gordon
 
 ```Bash
 ssh gordon.sdsc.edu
 qsub -I -q normal -l nodes=1:ppn=16:native,walltime=2:00:00 -A <ACCOUNT>
 ```
 
-# Step 4 Run txbr on fhv6
+## Step 4 Run **TxBR** on fhv6
 
 ```Bash
 # load singularity
