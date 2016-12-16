@@ -1,5 +1,6 @@
 [singularity]: http://singularity.lbl.gov/
-This page contains instructions on running TXBR on SDSC Gordon cluster using the txbr singularity image.
+[gordon]: http://www.sdsc.edu/support/user_guides/gordon.html
+This page contains instructions on running **TxBR** on [SDSC Gordon cluster][gordon] using the **TxBR** singularity image.
 
 
 # Step 1 Building singularity image
@@ -10,7 +11,7 @@ cd txbr-source
 make singularity
 ```
 
-# Step 2 Copy singularity image to Gordon
+# Step 2 Copy singularity image to [Gordon][gordon]
 
 * **Requires**
  * Linux with the following installed:
