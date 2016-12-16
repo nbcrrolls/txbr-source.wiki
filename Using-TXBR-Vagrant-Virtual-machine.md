@@ -15,6 +15,7 @@ Clone the txbr-source tree
 
 ```Bash
 git clone https://github.com/nbcrrolls/txbr-source.git
+# or download source tree from https://github.com/nbcrrolls/txbr-source/releases
 ```
 
 ### Step 2  Start up Vagrant virtual machine
