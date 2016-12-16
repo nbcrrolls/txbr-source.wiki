@@ -1,5 +1,13 @@
+[vagrant]: https://www.vagrantup.com/
+[virtualbox]: https://www.virtualbox.org/wiki/Downloads?replytocom=98578
+
 This page describes how to startup and use the Vagrant virtual machine definition included in the txbr-source source tree.
 
+### Requirements
+
+* [Vagrant][vagrant]
+* [Virtualbox][virtualbox]
+* git
 ### Step 1
 
 Clone the txbr-source tree
