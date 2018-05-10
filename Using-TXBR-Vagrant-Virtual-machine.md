@@ -27,44 +27,19 @@ vagrant up
 
 ### Step 3 Getting **TXBR** onto Vagrant VM
 
-There are three options here. Option **1** is to download txbr from github on the host computer and copy over to Vagrant. Option **2** is to copy the txbr source tree into **vagrant** folder so the VM can see it. Option **3** (documented below) is to directly clone txbr from github on the vm.
-
-#### Option 3
-
 First connect to the vagrant virtual machine:
 
 ```Bash
 vagrant ssh -- -X
+cd /home/vagrant
+git clone https://github.com/nbcrrolls/txbr-source.git
 ``` 
 
-#### Option 2
+### Step 4 Build & Install txbr
 
-First download a copy of the txbr source tree as a zip file from:
-
-https://github.com/nbcrrolls/txbr-source
-
-By clicking on the **Clone or download** button circled in red below. Then click on **Download ZIP** button at bottom of popup that appears, circled in green below.
-
-![Download txbr source from github](images/download_source.png)
-
-Now copy or move the downloaded **zip** file to **vagrant/** directory under current source tree.  
-Below is a command to do this if the terminal is currently residing in **txbr-source** directory and on a Linux box:
-
-```Bash
-mv Downloads/txbr-source-master.zip vagrant/.
-```
-
-### Step 4 Connect to Vagrant virtual machine
-
-If not already connected from above.
-
-```Bash
-vagrant ssh -- -X
-``` 
-
-### Step 5 Build & Install txbr
 ```Bash
 # assuming connected to vm from step 3 and already within txbr-source directory
+cd /home/vagrant/txbr-source
 . /etc/profile.d/modules.sh
 module load mpi/openmpi-x86_64
 export LD_LIBRARY_PATH=/lib64:/usr/lib64/mpich/lib:/usr/local/IMOD/lib:/usr/local/IMOD/qtlib
