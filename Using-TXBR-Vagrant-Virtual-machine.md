@@ -27,27 +27,15 @@ vagrant up
 
 ### Step 3 Getting **TXBR** onto Vagrant VM
 
-There are three options here. Option **1** is to download txbr from github on the host computer and copy over to Vagrant. Option **2** is to copy the txbr source tree into **vagrant** folder so the VM can see it. Option **3** is to directly clone txbr from github on the vm.
+There are three options here. Option **1** is to download txbr from github on the host computer and copy over to Vagrant. Option **2** is to copy the txbr source tree into **vagrant** folder so the VM can see it. Option **3** (documented below) is to directly clone txbr from github on the vm.
 
-#### Option 1
+#### Option 3
 
 First connect to the vagrant virtual machine:
 
 ```Bash
 vagrant ssh -- -X
 ``` 
-
-Use **git** to download the repo
-```Bash
-cd /home/vagrant
-git clone https://github.com/nbcrrolls/txbr-source.git
-```
-
-Build & install Txbr
-```Bash
-cd txbr-source
-
-
 
 #### Option 2
 
@@ -68,16 +56,18 @@ mv Downloads/txbr-source-master.zip vagrant/.
 
 ### Step 4 Connect to Vagrant virtual machine
 
+If not already connected from above.
+
 ```Bash
 vagrant ssh -- -X
 ``` 
 
 ### Step 5 Build & Install txbr
 ```Bash
-# assuming connected to vm from step 3
-cp /vagrant/txbr-source-master.zip .
-unzip txbr-source-master
-cd txbr-source-master
+# assuming connected to vm from step 3 and already within txbr-source directory
+. /etc/profile.d/modules.sh
+module load mpi/openmpi-x86_64
+export LD_LIBRARY_PATH=/lib64:/usr/lib64/mpich/lib:/usr/local/IMOD/lib:/usr/local/IMOD/qtlib
 python setup.py build
 sudo python setup.py install
 ```
