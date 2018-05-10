@@ -37,10 +37,16 @@ First connect to the vagrant virtual machine:
 vagrant ssh -- -X
 ``` 
 
+Use **git** to download the repo
 ```Bash
 cd /home/vagrant
 git clone https://github.com/nbcrrolls/txbr-source.git
 ```
+
+Build & install Txbr
+```Bash
+cd txbr-source
+
 
 
 #### Option 2
