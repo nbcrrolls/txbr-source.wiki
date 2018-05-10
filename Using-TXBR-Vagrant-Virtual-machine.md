@@ -31,6 +31,20 @@ There are three options here. Option **1** is to download txbr from github on th
 
 #### Option 1
 
+First connect to the vagrant virtual machine:
+
+```Bash
+vagrant ssh -- -X
+``` 
+
+```Bash
+cd /home/vagrant
+git clone https://github.com/nbcrrolls/txbr-source.git
+```
+
+
+#### Option 2
+
 First download a copy of the txbr source tree as a zip file from:
 
 https://github.com/nbcrrolls/txbr-source
