@@ -53,7 +53,7 @@ When satisfied with configuration click **Next** circled in red.
 
 ![Stack name field](images/configure_stack_stack_name.png)
 
- * This field sets the name of the stack. By default TxBR [CloudFormation][cloudformation] template uses the name **txbr-stack-vVERSION**, but can be customized if desired. 
+ * This field sets the name of the stack. By default TxBR [CloudFormation][cloudformation] template uses the name **txbr-stack-VERSION**, but can be customized if desired. 
 
 **NOTE:** Duplicate stack names are **NOT** allowed so multiple launches will require adjustment of this field.
 
