@@ -64,7 +64,7 @@ When satisfied with configuration click **Next** circled in red.
 
 ![EC2 instance type field](images/configure_stack_instancetype.png)
 
- * Defines, via dropdown, type of [EC2][ec2] instance to spin up. [p3][p3] instances are faster, but more expensive then [p2][p2] instances. See [Pricing][pricing] for current prices.
+ * Defines, via dropdown, type of [EC2][ec2] instance to spin up. See [Pricing][pricing] for current prices.
 
 ![Keypair field](images/configure_stack_keyname.png)
 
