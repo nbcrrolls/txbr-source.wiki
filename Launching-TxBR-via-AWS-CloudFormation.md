@@ -30,7 +30,7 @@ This page describes steps to run TxBR via an [AWS][aws] [EC2][ec2] instance via 
 
 **Link below will launch in Oregon Region:**
 
-[![Launch CDeep3m AWS CloudFormation link](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=txbr-stack-3-1-2rc6&templateURL=https://s3-us-west-2.amazonaws.com/txbr-releases/3.1.2rc6/txbr_3.1.2rc6_basic_cloudformation.json)
+[![Launch TxBR AWS CloudFormation link](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=txbr-stack-3-1-2rc6&templateURL=https://s3-us-west-2.amazonaws.com/txbr-releases/3.1.2rc6/txbr_3.1.2rc6_basic_cloudformation.json)
 
 **WARNING: Running the above CloudFormation stack will result in EC2 charges**
 
@@ -58,11 +58,11 @@ When satisfied with configuration click **Next** circled in red.
 
 **NOTE:** Duplicate stack names are **NOT** allowed so multiple launches will require adjustment of this field.
 
-![GPU disksize field](images/configure_stack_gpudisksize.png)
+![Disksize field](images/configure_stack_gpudisksize.png)
 
  * This field sets the size of the disk on the GPU [EC2][ec2] instance to spin up. The default is **100** gigabytes. 
 
-![GPU instance type field](images/configure_stack_gpuinstancetype.png)
+![EC2 instance type field](images/configure_stack_gpuinstancetype.png)
 
  * Defines, via dropdown, type of [EC2][ec2] instance to spin up. [p3][p3] instances are faster, but more expensive then [p2][p2] instances. See [Pricing][pricing] for current prices.
 
@@ -70,7 +70,7 @@ When satisfied with configuration click **Next** circled in red.
 
  * Sets [ssh][ssh] [Keypair][ec2keypair] to add to the GPU [EC2][ec2] instance that will be spun up. This field is a dropdown listing [Keypairs][ec2keypair] already setup with [AWS][aws] account. This must be set otherwise it will **NOT** be possible to [ssh][ssh] into the gpu machine. [Click here for more information on AWS EC2 Keypairs][ec2keypair]
 
-![SSH Location field](images/configure_stack_sshlocation.png)
+![AccessLocation field](images/configure_stack_sshlocation.png)
 
  * Sets what [IPV4][ipv4] ip addresses are allowed to access GPU [EC2][ec2] instance. This field expecs an [IPV4 Cidr][ipv4cidr]. The default value of **0.0.0.0/0** allows access from everywhere and is **NOT** recommended. It is probably better to set the ip address to the address of your machine. Sites like (https://www.whatismyip.com/) can get retrieve your ip address and the cidr notation for single address is just the address with **/32** added to the end. 
 
