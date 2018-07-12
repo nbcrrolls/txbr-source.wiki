@@ -55,8 +55,11 @@ When satisfied with configuration click **Next** circled in red.
 
  * This field sets the name of the stack. By default TxBR [CloudFormation][cloudformation] template uses the name **txbr-stack-vVERSION**, but can be customized if desired. 
 
-
 **NOTE:** Duplicate stack names are **NOT** allowed so multiple launches will require adjustment of this field.
+
+![CIL Dataset ID](images/configure_stack_cildatasetid.png)
+
+* **NOT WORKING** In the **future** this field will accept an id from the [Cell Image Library][cil] and download that dataset to the instance as the machine boots up
 
 ![Disksize field](images/configure_stack_disksize.png)
 
