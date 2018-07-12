@@ -31,4 +31,4 @@ Check box (circled in red) next to [stack][stack] to delete and click on **"Acti
 
 After confirming deletion of [stack][stack] the status should now show something similar to **"DELETE_IN_PROGRESS"** in status field of [stack][stack] (circled in red below) if [stack][stack] is being deleted.
 
-![Delete Stack in progress in CloudFormation console](images/delete_stack_in_progress.png)
+![Delete Stack in progress in CloudFormation console](images/delete_in_progress.png)
