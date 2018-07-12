@@ -63,7 +63,7 @@ When satisfied with configuration click **Next** circled in red.
 
 ![Disksize field](images/configure_stack_disksize.png)
 
- * This field sets the size of the disk on the GPU [EC2][ec2] instance to spin up. The default is **100** gigabytes. 
+ * This field sets the size of the disk on the [EC2][ec2] instance to spin up. The default is **500** gigabytes and max value is **2000** since that is the largest a boot disk partition can be made. 
 
 ![EC2 instance type field](images/configure_stack_instancetype.png)
 
