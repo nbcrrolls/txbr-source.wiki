@@ -59,7 +59,7 @@ When satisfied with configuration click **Next** circled in red.
 
 ![CIL Dataset ID](images/configure_stack_cildatasetid.png)
 
-* **NOT WORKING** In the **future** this field will accept an id from the [Cell Image Library][cil] and download that dataset to the instance as the machine boots up
+* In the **future** this field will accept an id from the [Cell Image Library][cil] and download that dataset to the instance as the machine boots up. **NOT WORKING YET!!!**
 
 ![Disksize field](images/configure_stack_disksize.png)
 
