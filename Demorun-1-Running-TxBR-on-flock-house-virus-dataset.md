@@ -5,8 +5,9 @@
 
 These steps below perform reconstruction of flock house virus dataset that is part of the TxBR distribution.
 
-![A movie showing input data for flock house virus](images/fhv6preali.gif)
+This animation below shows the input data (2 collections with 60 tilts each) along with green circles that track the beads used for reconstruction.
 
+![A movie showing input data for flock house virus](images/fhv6preali.gif)
 
 
 ### Step 1) Connect via ssh to instance created by these [instructions](yo)
@@ -72,7 +73,11 @@ INFO: Total Time for the backprojection: 20.446744
 3dmod: cannot connect to X server 
 ```
 
-Final results are stored in **txbr-backprojection/bin1/fhv6_z_-50.0.out** which is an [MRC][mrc] file.
+Final results are stored in **txbr-backprojection/bin1/fhv6_z_-50.0.out** which is an [MRC][mrc] file. The animation below shows the reconstruction.
+
+
+
+
 
 
 
