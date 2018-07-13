@@ -3,7 +3,7 @@
 
 ## Reconstruction of Flockhouse virus via TxBR
 
-These steps below perform reconstruction of Flockhouse virus dataset that is part of the TxBR distribution.
+These steps below perform reconstruction of flock house virus dataset that is part of the TxBR distribution.
 
 ### Step 1) Connect via ssh to instance created by these [instructions](yo)
 
