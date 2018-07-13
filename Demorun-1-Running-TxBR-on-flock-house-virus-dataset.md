@@ -75,6 +75,7 @@ INFO: Total Time for the backprojection: 20.446744
 
 Final results are stored in **txbr-backprojection/bin1/fhv6_z_-50.0.out** which is an [MRC][mrc] file. The animation below shows the reconstruction.
 
+![A movie reconstruction for flock house virus](images/fhv6_reconstruction.gif)
 
 
 
