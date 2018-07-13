@@ -10,7 +10,7 @@ This animation below shows the input data (2 collections with 60 tilts each) alo
 ![A movie showing input data for flock house virus](images/fhv6preali.gif)
 
 
-### Step 1) Connect via ssh to instance created by these [instructions](yo)
+### Step 1) Connect via ssh to instance created by these [instructions](Launching-TxBR-via-AWS-CloudFormation)
 
 ```Bash
 ssh centos@PublicDNS_VALUEFROM_WEBPAGE_ABOVE
