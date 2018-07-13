@@ -1,3 +1,6 @@
+[mrc]: http://bio3d.colorado.edu/imod/doc/mrc_format.txt
+[m5]: https://aws.amazon.com/ec2/instance-types/m5/
+
 ## Reconstruction of Flockhouse virus via TxBR
 
 These steps below perform reconstruction of Flockhouse virus dataset that is part of the TxBR distribution.
@@ -65,7 +68,7 @@ INFO: Total Time for the backprojection: 20.446744
 3dmod: cannot connect to X server 
 ```
 
-Final results are stored in **TODO**
+Final results are stored in **txbr-backprojection/bin1/fhv6_z_-50.0.out** which is an [MRC][mrc] file.
 
 
 
