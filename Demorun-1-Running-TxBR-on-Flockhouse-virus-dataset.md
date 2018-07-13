@@ -30,6 +30,40 @@ runtxbr.py -b fhv6a,fhv6b
 
 Output:
 
+```Bash
+INFO: txbr_align.py -b fhv6a,fhv6b -d /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6 --wd /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6 --bin 1
+INFO: Load project: (b='fhv6a,fhv6b',d='/home/centos/txbr-source-3.1.2rc6/examples/data/fhv6',bin='1')
+INFO: Initialize TxBR project: (/home/centos/txbr-source-3.1.2rc6/examples/data/fhv6,fhv6) ['a', 'b']
+INFO: Project bin factor set to: 1
+INFO: Load Reconstruction from /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/fhv6.txbr
+INFO: Reconstruction loaded for series /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/fhv6.txbr...
+INFO: Load series: (b='fhv6a',d='/home/centos/txbr-source-3.1.2rc6/examples/data/fhv6',bin='1')
+INFO: Set the bin factor of txbr.utilities.datastack.MRCStack: /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/fhv6a.preali, bin=1 to 1
+INFO: Load tilt angles for series <txbr.txbr.TxBRSerie: basename='fhv6a', dir='/home/centos/txbr-source-3.1.2rc6/examples/data/fhv6', wd='/home/centos/txbr-source-3.1.2rc6/examples/data/fhv6'>.
+INFO: 63 tilt angles loaded for fhv6a... from its stack
+INFO: Loading map from /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/fhv6a.txbr.bin1.
+INFO: Projection Map loaded for /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/fhv6a.txbr.bin1...
+INFO: Loading map from /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/fhv6a.trj.
+WARNING: Unable to load maps from /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/fhv6a.trj!
+INFO: Validate the series <txbr.txbr.TxBRSerie: basename='fhv6a', dir='/home/centos/txbr-source-3.1.2rc6/examples/data/fhv6', wd='/home/centos/txbr-source-3.1.2rc6/examples/data/fhv6'> against its metadata
+INFO: (stack<->metadata)  sx: 1.00<->1.00    sy: 1.00<->1.00
+INFO: Rescale series fhv6a to reconstruction <txbr.txbr.Reconstruction: fhv6 x:[-16.0,404.0] y:[-19.0,402.0] z:[-50.0,51.0]  scale:[1.0,1.0,1.0]>
+INFO: Validate the series <txbr.txbr.TxBRSerie: basename='fhv6a', dir='/home/centos/txbr-source-3.1.2rc6/examples/data/fhv6', wd='/home/centos/txbr-source-3.1.2rc6/examples/data/fhv6'> against its metadata
+INFO: (stack<->metadata)  sx: 1.00<->1.00    sy: 1.00<->1.00
+INFO: Series 'fhv6a' has been added
+INFO: Load series: (b='fhv6b',d='/home/centos/txbr-source-3.1.2rc6/examples/data/fhv6',bin='1')
+INFO: Set the bin factor of txbr.utilities.datastack.MRCStack: /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/fhv6b.preali, bin=1 to 1
+.
+.
+.
+.
+[/home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/txbr-backprojection/bin1/fhv6_z_-50.0.out] /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/txbr-backprojection/bin1/fhv6_z_-50.00.out 99
+[/home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/txbr-backprojection/bin1/fhv6_z_-50.0.out] /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/txbr-backprojection/bin1/fhv6_z_-50.00.out 100
+[/home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/txbr-backprojection/bin1/fhv6_z_-50.0.out] /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/txbr-backprojection/bin1/fhv6_z_-50.00.out 101
+INFO: imod /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/txbr-backprojection/bin1/fhv6_z_-50.0.out /home/centos/txbr-source-3.1.2rc6/examples/data/fhv6/txbr-align/bin1/fhv6.mod
+INFO: Total Time for the backprojection: 20.446744
+3dmod: cannot connect to X server 
+```
 
 Final results are stored in **TODO**
 
