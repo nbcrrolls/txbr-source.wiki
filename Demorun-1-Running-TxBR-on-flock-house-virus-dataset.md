@@ -1,9 +1,13 @@
 [mrc]: http://bio3d.colorado.edu/imod/doc/mrc_format.txt
 [m5]: https://aws.amazon.com/ec2/instance-types/m5/
 
-## Reconstruction of Flockhouse virus via TxBR
+## Reconstruction of flock house virus via TxBR
 
 These steps below perform reconstruction of flock house virus dataset that is part of the TxBR distribution.
+
+![A movie showing input data for flock house virus](images/fhv6preali.gif)
+
+
 
 ### Step 1) Connect via ssh to instance created by these [instructions](yo)
 
