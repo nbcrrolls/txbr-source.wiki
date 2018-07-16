@@ -6,9 +6,6 @@ This page describes deployment process for TxBR
 
 ### NOTE: Releases should be done from **master** branch. 
 
-
-Testing
-
 # Testing
 
 # Updating version
