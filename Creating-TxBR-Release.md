@@ -27,6 +27,10 @@ git commit -m 'updated to version 3.1.5rc1' VERSION
 git push origin <branch name or master>
 ```
 
+# Update HISTORY.rst with changes
+
+Update the **HISTORY.rst** file with changes in version. Be sure to commit and push these changes to github.
+
 # Create distribution
 
 Run **make dist** which creates a distribution locally that can be examined by looking in **dist/** directory
@@ -64,5 +68,14 @@ drwxrwxr-x 10 churas churas     4096 Jul 16 13:33 txbr-3.1.5rc1
 ```Bash
 make release
 ```
+
+# Document release on github
+
+1. From https://github.com/nbcrrolls/txbr-source click on **releases** link.
+1. Click on the **Draft a new release** button. 
+1. In the **Tag version** field select the version set above.
+1. Enter a release title and describe changes in release copying notes put into **HISTORY.rst**.
+1. Attach source tree and cloudformation template created above to release via the **Attach binaries** link on the page.
+1. Click publish release.
 
 
