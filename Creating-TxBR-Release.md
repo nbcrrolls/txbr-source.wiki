@@ -55,9 +55,9 @@ rm -f .coverage
 rm -fr htmlcov/
 cp: cannot copy a directory, 'dist', into itself, 'dist/txbr-3.1.5rc1/./dist'
 total 16116
-drwxrwxr-x 10 churas churas     4096 Jul 16 13:33 txbr-3.1.5rc1
--rw-rw-r--  1 churas churas    12419 Jul 16 13:33 txbr_3.1.5rc1_basic_cloudformation.json
--rw-rw-r--  1 churas churas 16481706 Jul 16 13:33 txbr-3.1.5rc1.tar.gz
+drwxrwxr-x 10 foo foo     4096 Jul 16 13:33 txbr-3.1.5rc1
+-rw-rw-r--  1 foo foo    12419 Jul 16 13:33 txbr_3.1.5rc1_basic_cloudformation.json
+-rw-rw-r--  1 foo foo 16481706 Jul 16 13:33 txbr-3.1.5rc1.tar.gz
 ```
 
 
