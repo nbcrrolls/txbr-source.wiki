@@ -1,5 +1,6 @@
 [mrc]: http://bio3d.colorado.edu/imod/doc/mrc_format.txt
 [m5]: https://aws.amazon.com/ec2/instance-types/m5/
+[howto]: https://confluence.crbs.ucsd.edu/pages/viewpage.action?pageId=13042123
 
 ## Reconstruction of flock house virus via TxBR
 
@@ -31,6 +32,8 @@ ls
 ### Step 2) Run runtxbr.py
 
 This step runs TxBR prediction on flockhouse virus. There are two tilts in this dataset (fhv6a & fhv6b) and must be specified on the command line as a comma delimited fashion with **-b** argument as seen below.
+
+**NOTE:** [Click here for more information on TxBR][howto]
 
 ```Bash
 runtxbr.py -b fhv6a,fhv6b
