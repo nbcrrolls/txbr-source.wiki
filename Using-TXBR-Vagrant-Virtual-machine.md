@@ -47,6 +47,8 @@ python setup.py build
 sudo python setup.py install
 ```
 
+**NOTE:** The three lines above `. /etc/profile.d/modules, module load.., and export LD_LIBRARY_PATH` need to be run (or ideally added to .bashrc or .bash_profile) if one wants to run txbr in another terminal
+
 ### Step 6 Reconstruct flockhouse virus in example directory
 
 ```Bash
